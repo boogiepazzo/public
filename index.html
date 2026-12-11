@@ -3,7 +3,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Dr. Moises Romero — Procurement &amp; AI Digitalisation | Head of Risk and Regulatory Engineering, Certexi | ex-Tesla | ex-DLR | ex-BASF</title>
+<title>Dr. Moises Romero — Procurement &amp; AI Digitalisation | Head of Risk and Regulatory Engineering, Certexi | ex-Tesla | ex-DLR | ex-BASF | Hermes Desktop</title>
+  <!-- GOOGLE SITE VERIFICATION: paste the <meta name="google-site-verification" ...> tag from Search Console on the next line -->
+
 
   <!-- ═══════════════════════════════════════════════════════════
        SEO & SOCIAL META
@@ -733,6 +735,18 @@ footer{background:#3a3133;color:rgba(255,255,255,0.4);text-align:center;padding:
 .impressum-inner p{color:var(--muted);font-size:0.88rem;line-height:1.8;margin-bottom:0.5rem;}
 .impressum-inner a{color:var(--red);}
 
+/* ===== HERMES DESKTOP ===== */
+#hermes{background:var(--white);}
+.hermes-box{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:1.1fr 0.9fr;gap:2rem;align-items:start;}
+.hermes-box p{color:var(--muted);line-height:1.8;font-size:0.96rem;margin-bottom:1rem;}
+.hermes-card{background:var(--off);border:1px solid var(--border);border-radius:12px;padding:1.5rem 1.75rem;}
+.hermes-card h3{font-size:1rem;color:var(--taupe);margin-bottom:0.8rem;}
+.hermes-card ul{list-style:none;display:grid;gap:0.55rem;}
+.hermes-card li{position:relative;padding-left:1.2rem;color:var(--muted);font-size:0.88rem;line-height:1.6;}
+.hermes-card li::before{content:'';position:absolute;left:0;top:0.6em;width:6px;height:6px;border-radius:50%;background:var(--red);}
+.hermes-card li strong{color:var(--text);}
+@media(max-width:900px){.hermes-box{grid-template-columns:1fr;}}
+
 /* ===== CV ENHANCEMENTS (Dec 2026) ===== */
 .stats-grid{grid-template-columns:repeat(7,1fr);max-width:1320px;}
 .stat-cell.new .stat-num{color:#fff;}
@@ -820,6 +834,7 @@ footer{background:#3a3133;color:rgba(255,255,255,0.4);text-align:center;padding:
   <ul class="nav-links">
     <li><a href="#about" data-i18n="nav_about">About</a></li>
     <li><a href="#apps" data-i18n="nav_apps">Apps</a></li>
+    <li><a href="#hermes">Hermes Desktop</a></li>
     <li><a href="#risk" data-i18n="nav_risk">Risk &amp; Compliance</a></li>
     <li><a href="#career" data-i18n="nav_career">Career</a></li>
     <li><a href="#photos" data-i18n="nav_gallery">Gallery</a></li>
@@ -837,6 +852,7 @@ footer{background:#3a3133;color:rgba(255,255,255,0.4);text-align:center;padding:
 <div class="mobile-menu" id="mobile-menu">
   <a href="#about" onclick="closeMobileMenu()">About</a>
   <a href="#apps" onclick="closeMobileMenu()">Apps</a>
+  <a href="#hermes" onclick="closeMobileMenu()">Hermes Desktop</a>
   <a href="#risk" onclick="closeMobileMenu()">Risk & Compliance</a>
   <a href="#career" onclick="closeMobileMenu()">Career</a>
   <a href="#photos" onclick="closeMobileMenu()">Gallery</a>
@@ -844,6 +860,7 @@ footer{background:#3a3133;color:rgba(255,255,255,0.4);text-align:center;padding:
   <a href="#portfolio-app" onclick="closeMobileMenu()">Portfolio App</a>
   <a href="#blog" onclick="closeMobileMenu()">Blog</a>
   <a href="#contact-form" onclick="closeMobileMenu()">Contact</a>
+  <a href="https://boogiepazzo.github.io/public/privacy.html">Privacy Policy</a>
   <a href="#impressum" onclick="closeMobileMenu()">Impressum</a>
 </div>
 
@@ -1015,6 +1032,31 @@ footer{background:#3a3133;color:rgba(255,255,255,0.4);text-align:center;padding:
       <span class="love-item">🖥️ <span data-i18n="love_1">Datacenters</span></span>
       <span class="love-item">🏗️ <span data-i18n="love_2">Construction</span></span>
       <span class="love-item">👥 <span data-i18n="love_3">Multi-user apps</span></span>
+    </div>
+  </div>
+</section>
+
+<!-- HERMES DESKTOP (application homepage content for Google OAuth verification) -->
+<section id="hermes">
+  <div class="section-header fade-in">
+    <div class="section-tag">Application</div>
+    <h2 class="section-title">Hermes Desktop</h2>
+    <div class="section-line"></div>
+  </div>
+  <div class="hermes-box fade-in">
+    <div>
+      <p><strong>Hermes Desktop</strong> is a personal desk assistant, developed by Dr. Moises Romero, that runs on the user's own computer. It brings the user's email, calendar and files together in one desktop application so they can be read, searched and organised from a single place.</p>
+      <p>To do this, Hermes Desktop asks the user to sign in with Google and requests access to their Google account data. That data is used only to provide the assistant's features to the signed-in user. It stays on the user's computer, and it is not shared with third parties, not sold, and not used for advertising.</p>
+      <a href="https://boogiepazzo.github.io/public/privacy.html"><div class="btn-red">Hermes Desktop Privacy Policy</div></a>
+    </div>
+    <div class="hermes-card">
+      <h3>Why Hermes Desktop requests Google user data</h3>
+      <ul>
+        <li><strong>Name, email address and profile:</strong> to sign the user in and show which account is connected.</li>
+        <li><strong>Gmail:</strong> to show and search the user's email and, where permitted, to draft or send messages on the user's instruction.</li>
+        <li><strong>Google Calendar:</strong> to show and manage the user's calendar events.</li>
+        <li><strong>Google Drive, Docs and Sheets:</strong> to find, open and work with the user's files.</li>
+      </ul>
     </div>
   </div>
 </section>
@@ -2102,6 +2144,7 @@ footer{background:#3a3133;color:rgba(255,255,255,0.4);text-align:center;padding:
 
     <h3>Data Protection / Datenschutz</h3>
     <p>This website does not use cookies or tracking scripts by default. A privacy-respecting visit counter may be enabled using <a href="https://www.goatcounter.com" target="_blank" rel="noopener">GoatCounter</a> (open-source, GDPR-compliant, no personal data collected). Contact form submissions are processed exclusively via your own email client (mailto: protocol) — no data is transmitted to or stored on any server operated by this website.</p>
+    <p>The privacy policy for the <strong>Hermes Desktop</strong> application, including its handling of Google user data, is published at <a href="https://boogiepazzo.github.io/public/privacy.html">https://boogiepazzo.github.io/public/privacy.html</a>.</p>
 
     <h3>Streitschlichtung / Dispute Resolution</h3>
     <p>The European Commission provides a platform for online dispute resolution (OS): <a href="https://ec.europa.eu/consumers/odr" target="_blank" rel="noopener">https://ec.europa.eu/consumers/odr</a>. The author is not obligated to participate in dispute resolution proceedings before a consumer arbitration board.</p>
@@ -2116,6 +2159,7 @@ footer{background:#3a3133;color:rgba(255,255,255,0.4);text-align:center;padding:
     <span style="color:rgba(255,255,255,0.15);margin:0 0.75rem;">|</span>
     <span>moises.a.romero (at) gmail.com</span>
   </div>
+  <div style="margin-bottom:0.4rem;"><a href="#hermes" style="color:rgba(255,255,255,0.7);">Hermes Desktop</a> &nbsp;·&nbsp; <a href="https://boogiepazzo.github.io/public/privacy.html" style="color:rgba(255,255,255,0.7);">Privacy Policy</a></div>
   <div>Berlin · Barcelona · 2026 | Website by Dr. Moi Romero — Claude CoWork</div>
 </footer>
 
